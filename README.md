@@ -7,7 +7,7 @@ and catching the light. Drag a finger to leave a wake. Circle a finger to stir a
 twists the picture, then let go and watch it unwind. Switch to **gloop** for a thick, slow
 liquid that oozes back instead of wobbling.
 
-<!-- Add a short GIF or video of it running here. -->
+<p align="center"><img src="docs/demo.gif" width="320" alt="RippleFX running on a round touch-screen pendant"></p>
 
 RippleFX doesn't care what screen or touch controller you use. You give it a picture (RGB565, in
 RAM), tell it where the finger is, and it hands back the rippled, twisted picture row by row
